@@ -16,6 +16,8 @@ npm run ask -- "What was my Christmas wish?"
 
 The answer above is an excerpt from the new reply. The lookup took 4.0 seconds and matched the original card word for word.
 
+![Door VII Memory Card with the same answer four days later](memory-card-31-dec.png)
+
 ## Original card · 27 December 2026
 
 ![Door IV Memory Card with the original question and wish](memory-card-27-dec.png)
