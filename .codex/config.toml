@@ -1,0 +1,6 @@
+[mcp_servers."0gm-memory"]
+command = "node"
+args = ["src/memory.mjs", "serve"]
+env_vars = ["ZG_API_KEY"]
+tool_timeout_sec = 300
+enabled_tools = ["ask_memory", "memory_status"]
